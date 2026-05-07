@@ -1,11 +1,11 @@
 ---
 title: Alessio Coltellacci
 author: Alessio Coltellacci
-shortbio: PhD student in computer science
-description-meta: PhD candidate in Computer Science with a focus on type theory and logic.
+shortbio: Postdoctoral researcher at the IT University of Copenhagen
+description-meta: Postdoctoral researcher in Computer Science with a focus on type theory, logic and category theory.
 og-url: https://no.github.io
-location: INRIA Nancy, LORIA, France
-email: alessio.coltellacci@inria.fr
+location: IT University, Copenhagen, Danemark
+email: alecol@itu.dk
 picture: img/me.jpeg
 picture-round: true
 side-by-side: true
@@ -19,14 +19,14 @@ footer: >-
   [basicpage template](https://github.com/basicpage/basicpage.github.io),
   made to be easy to use! 🎓
 ---
+I am a postdoctoral researcher at the IT University of Copenhagen contributing to the advancement of Quantitative Linear Logic (QLL), with a focus on higher-order extensions and metric-based type-theoretic foundations.
 
-I am a PhD student in the Veridis team at Inria Nancy, LORIA, under the supervision of [Stephan Merz](https://members.loria.fr/Stephan.Merz/) and [Gilles Dowek](https://lsv.ens-paris-saclay.fr/~dowek/). I am also an associate member of the Deducteam at the Laboratoire Méthodes Formelles.
+I did my PhD in the Veridis team at Inria Nancy, LORIA, under the supervision of [Stephan Merz](https://members.loria.fr/Stephan.Merz/) and [Gilles Dowek](https://lsv.ens-paris-saclay.fr/~dowek/). I am also an associate member of Deducteam at the Laboratoire Méthodes Formelles.
 
-My primary research interests focus on type theory, logic, and automated reasoning. 
+My primary research interests are type theory, logic, and automated reasoning. 
 My current research involves proving the correctness of Satisfiability Modulo Theories (SMT) solvers used in automated theorem proving.
-I have independently studied category theory and topos theory as complementary areas of interest, with the goal of contributing to these fields in the future.
 
-I am also a member of [Europroof working group 1](https://europroofnet.github.io/wg1/): _Tools on Proof Systems Interoperability_.
+I am a member of the [CARMA](https://team.inria.fr/carma/) where I contribute to improving the state of the art in SMT solving, and of [Europroof working group 1](https://europroofnet.github.io/wg1/): _Tools on Proof Systems Interoperability_.
 
 **Research interests:**
 - Logical frameworks
@@ -79,10 +79,10 @@ I am also a member of [Europroof working group 1](https://europroofnet.github.io
 ## Journal papers
 
 ``` yaml {.paper}
-title: "[Submitted] Reconstruction of SMT proofs with Lambdapi"
+title: "Reconstruction of SMT proofs with Lambdapi"
 authors: "Alessio Coltellacci, Bruno Andreotti, Haniel Barbosa, Gilles Dowek, Stephan Merz"
 venue: "Acta Informatica"
-year: 2025
+year: 2026
 url: "https://link.springer.com/journal/236"
 ```
 
