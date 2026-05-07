@@ -48,6 +48,7 @@ I am a member of the [CARMA](https://team.inria.fr/carma/) where I contribute to
 "files": [
   { "text": "Paper", "type": "pdf", "src": "https://link.springer.com/chapter/10.1007/978-3-032-04167-8_20" },
   { "text": "Bibtex", "type": "bib", "src": "https://citation-needed.springer.com/v2/references/10.1007/978-3-032-04167-8_20?format=bibtex&flavour=citation" },
+  { "text": "Record", "type": "video", "src": "https://youtu.be/fxS9n3PE_2U" },
   { "text": "Formalisation", "type": "git", "src": "https://github.com/NotBad4U/carcara/tree/lambdapi-translate" }
 ]
 ```
@@ -78,12 +79,17 @@ I am a member of the [CARMA](https://team.inria.fr/carma/) where I contribute to
 
 ## Journal papers
 
-``` yaml {.paper}
-title: "Reconstruction of SMT proofs with Lambdapi"
-authors: "Alessio Coltellacci, Bruno Andreotti, Haniel Barbosa, Gilles Dowek, Stephan Merz"
-venue: "Acta Informatica"
-year: 2026
-url: "https://link.springer.com/journal/236"
+``` json {.paper}
+"title": "Reconstruction of SMT proofs with Lambdapi",
+"authors": "Alessio Coltellacci, Bruno Andreotti, Haniel Barbosa, Gilles Dowek, Stephan Merz",
+"venue": "Acta Informatica",
+"year": "2026",
+"url": "https://link.springer.com/journal/236",
+"files": [
+  { "text": "Paper", "type": "pdf", "src": "https://doi.org/10.1007/s00236-025-00515-w" },
+  { "text": "Bibtex", "type": "bib", "src": "https://link.springer.com/article/10.1007/s00236-025-00515-w#citeas" },
+  { "text": "Formalisation", "type": "git", "src": "https://github.com/NotBad4U/carcara/tree/lambdapi-translate" }
+]
 ```
 
 # Invited Talks
