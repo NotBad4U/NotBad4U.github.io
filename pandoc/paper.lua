@@ -5,6 +5,11 @@ function jsondata(data)
   newdata.title = data.title or {}
   newdata.url = data.url or ""
   newdata.authors = data.authors or {}
+  if type(data.authors) == "string" then
+    -- parse authors as markdown so names can carry homepage links
+    local blocks = pandoc.read(data.authors, "commonmark_x").blocks
+    newdata.authors = pandoc.Plain(pandoc.utils.blocks_to_inlines(blocks))
+  end
   newdata.venue = data.venue
   newdata.year = data.year
   newdata.files = data.files or pandoc.List()
